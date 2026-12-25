@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenShutter: does my shop need a licence?</title>
+<meta name="description" content="A demo that helps small shops in India find out if they need a trade licence, in six languages. Not a government website.">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="top">
+  <h1>OpenShutter</h1>
+  <div class="langs" id="langs" role="group" aria-label="Language"></div>
+  <div class="tools">
+    <label class="caps" id="capsbox"><input type="checkbox" id="caps"> English captions</label>
+    <button type="button" id="openscenes">Try a situation</button>
+    <button type="button" id="opentests">Run the checks</button>
+  </div>
+</header>
+<div class="front">
+  <div class="awning" aria-hidden="true"></div>
+  <div class="board" id="board"></div>
+  <div class="tabs" id="tabs"></div>
+  <main class="bays" id="bays">
+    <section class="talk" aria-label="Conversation">
+      <div class="log" id="log" role="log" aria-live="polite" tabindex="0"></div>
+      <div class="counter" id="counter">
+        <div class="chips" id="chips"></div>
+        <form class="say" id="say">
+          <button type="button" class="mic" id="mic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 1 0-8 0v5a4 4 0 0 0 4 4Zm7-4a1 1 0 1 0-2 0 5 5 0 0 1-10 0 1 1 0 1 0-2 0 7 7 0 0 0 6 6.92V21a1 1 0 1 0 2 0v-3.08A7 7 0 0 0 19 11Z"/></svg><span id="miclabel"></span></button>
+          <input type="text" id="field" autocomplete="off" maxlength="300">
+          <button type="submit" class="send" id="send"></button>
+        </form>
+        <div class="extras"><button type="button" id="aloud" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 5V4L8 9H4Zm11.5-.9v7.8a4.500 4.500 0 0 0 0-7.8Zm0-4.300v2.200a6.500 6.500 0 0 1 0 12v2.200a8.500 8.500 0 0 0 0-16.400Z"/></svg><span id="aloudlabel"></span></button><button type="button" id="person"></button><button type="button" id="fresh"></button></div>
+        <p class="notice" id="notice" role="status"></p>
+      </div>
+    </section>
+    <section class="window" aria-label="Licence pack">
+      <div class="pack" id="pack" tabindex="0"></div>
+      <div class="shutter" id="shutter"><p id="wait"></p></div>
+    </section>
+  </main>
+</div>
+<dialog id="scenes" aria-labelledby="scenestitle"></dialog>
+<dialog id="tests" aria-labelledby="teststitle"></dialog>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
